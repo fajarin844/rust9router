@@ -1,0 +1,8 @@
+[package]
+name = "rust9router"
+version = "0.1.0"
+edition = "2021"
+description = "A small OpenAI-compatible LLM gateway written in Rust"
+license = "Apache-2.0"
+
+[dependencies]
